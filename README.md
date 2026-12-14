@@ -7,10 +7,8 @@
 
 <h3 align="center">Let's connect</h3>
 <p align="center">
-  <a href="https://kpaul404.github.io/Nganga-Kamau/"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.kaggle.com/paulnkamau"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge" alt="Kaggle"></a>
   <a href="https://zindi.world/users/Paul_K"><img src="https://img.shields.io/badge/Zindi-262626?style=for-the-badge" alt="Zindi"></a>
-  <a href="https://www.jstage.jst.go.jp/article/generativeai/3/0/3_40/_article/-char/en"><img src="https://img.shields.io/badge/Publication-262626?style=for-the-badge" alt="Publication"></a>
 </p>
 
 - 🔭 I’m currently working on **some other really cool stuff :)**
@@ -24,7 +22,7 @@
 | **🥇&nbsp;1st** | [Amini GeoFM: Decoding the Field](https://zindi.world/competitions/amini-geofm-decoding-the-field-challenge/leaderboard) | 2025 | Crop classification from Sentinel-2 time series |
 | **🥇&nbsp;1st** | [Adaptation Atlas: Infectious Diseases](https://observablehq.com/@paulk/adaptation-atlas-hackathon-track-4-infectious-diseases) | 2025 | Interactive climate and health analysis |
 | **🏆&nbsp;Grand&nbsp;Prize** | [Japan's 3rd AI Grand Prix](https://doi.org/10.24711/generativeai.3.0_40) | 2025 | Symphonic Mood Therapy, a published music recommendation system |
-| **🥈&nbsp;2nd&nbsp;of&nbsp;740** | [TAHMO Solar Radiation Prediction](https://zindi.world/competitions/tahmo-incoming-solar-radiation-prediction-challenge/discussions/33757) | 2026 | LightGBM, XGBoost and CatBoost ensemble |
+| **🥈&nbsp;2nd** | [TAHMO Solar Radiation Prediction](https://zindi.world/competitions/tahmo-incoming-solar-radiation-prediction-challenge/discussions/33757) | 2026 | LightGBM, XGBoost and CatBoost ensemble |
 | **🥈&nbsp;2nd,&nbsp;🥉&nbsp;3rd** | [BinEgo-360 Challenge, ICCV](https://x360dataset.github.io/BinEgo-360/) | 2025 | Temporal action localisation and video classification |
 | **🥈&nbsp;2nd&nbsp;prize** | [Rhea Soil Nutrient Prediction](https://zindi.world/competitions/rhea-soil-nutrient-prediction-challenge/leaderboard) | 2026 | Soil nutrient levels from geospatial data |
 | **🥉&nbsp;3rd** | [EY Urban Heat Island Challenge](https://zindi.world/competitions/urban-heat-island-challenge/discussions/30703) | 2026 | Urban heat intensity from Earth observation data |
