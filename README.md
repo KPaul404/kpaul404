@@ -1,25 +1,58 @@
-[![MasterHead](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/79731568097599.5b50bca477735.jpg)](https://rishavchanda.io)
-
+<a href="https://kpaul404.github.io/Nganga-Kamau/"><img src="./assets/banner.svg" alt="Paul Kamau, data scientist and petroleum engineer. Generative AI and geospatial machine learning." width="100%"></a>
 
 <h1 align="center">Hi 👋, I'm Paul</h1>
 <h3 align="center">I am passionate about Engineering and Data Science</h3>
 
-<img align="right" alt="Coding" width="400" src="https://nielseniq.com/wp-content/uploads/sites/4/2021/02/data-science-icon-animation-banner-clockwise-4.gif">
+<p align="center">I apply machine learning to public-interest problems in Africa, mostly with satellite data, climate data and generative AI.</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kpaul404" alt="kpaul404" /></a> </p>
+<h3 align="center">Let's connect</h3>
+<p align="center">
+  <a href="https://kpaul404.github.io/Nganga-Kamau/"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.kaggle.com/paulnkamau"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge" alt="Kaggle"></a>
+  <a href="https://zindi.world/users/Paul_K"><img src="https://img.shields.io/badge/Zindi-262626?style=for-the-badge" alt="Zindi"></a>
+  <a href="https://www.jstage.jst.go.jp/article/generativeai/3/0/3_40/_article/-char/en"><img src="https://img.shields.io/badge/Publication-262626?style=for-the-badge" alt="Publication"></a>
+</p>
 
-- 🔭 I’m currently working on **Some really cool stuff :)**
+- 🔭 I’m currently working on **KenyaLearn AI**, an adaptive learning platform piloted in Kenyan schools, and **some other really cool stuff :)**
 
 - ⚡ Fun fact **Poker night with my buddies is one of my favorite ways to unwind. I am no gambler.**
 
-<h3 align="left">Let's connect</h3>
-<p align="left">
+### Competition highlights
+
+| Result | Challenge | Year | What I worked on |
+| :-- | :-- | :-- | :-- |
+| **🥇&nbsp;1st** | [Amini GeoFM: Decoding the Field](https://zindi.world/competitions/amini-geofm-decoding-the-field-challenge/leaderboard) | 2025 | Crop classification from Sentinel-2 time series |
+| **🥇&nbsp;1st** | [Adaptation Atlas: Infectious Diseases](https://observablehq.com/@paulk/adaptation-atlas-hackathon-track-4-infectious-diseases) | 2025 | Interactive climate and health analysis |
+| **🏆&nbsp;Grand&nbsp;Prize** | [Japan's 3rd AI Grand Prix](https://doi.org/10.24711/generativeai.3.0_40) | 2025 | Symphonic Mood Therapy, a published music recommendation system |
+| **🥈&nbsp;2nd&nbsp;of&nbsp;740** | [TAHMO Solar Radiation Prediction](https://zindi.world/competitions/tahmo-incoming-solar-radiation-prediction-challenge/discussions/33757) | 2026 | LightGBM, XGBoost and CatBoost ensemble |
+| **🥈&nbsp;2nd,&nbsp;🥉&nbsp;3rd** | [BinEgo-360 Challenge, ICCV](https://x360dataset.github.io/BinEgo-360/) | 2025 | Temporal action localisation and video classification |
+| **🥈&nbsp;2nd&nbsp;prize** | [Rhea Soil Nutrient Prediction](https://zindi.world/competitions/rhea-soil-nutrient-prediction-challenge/leaderboard) | 2026 | Soil nutrient levels from geospatial data |
+| **🥉&nbsp;3rd** | [EY Urban Heat Island Challenge](https://zindi.world/competitions/urban-heat-island-challenge/discussions/30703) | 2026 | Urban heat intensity from Earth observation data |
+
+More results and projects are on [my portfolio](https://kpaul404.github.io/Nganga-Kamau/).
+
+### Languages and tools
+
+**Machine learning**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-262626?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-262626?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![scikit-learn](https://img.shields.io/badge/scikit--learn-262626?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![LightGBM](https://img.shields.io/badge/LightGBM-262626?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-262626?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-262626?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-262626?style=flat-square&logo=opencv&logoColor=5C9DFF) ![pandas](https://img.shields.io/badge/pandas-262626?style=flat-square&logo=pandas&logoColor=ffffff)
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-262626?style=flat-square&logo=python&logoColor=4B8BBE) ![SQL](https://img.shields.io/badge/SQL-262626?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-262626?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-262626?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Java](https://img.shields.io/badge/Java-262626?style=flat-square&logo=openjdk&logoColor=ffffff) ![MATLAB](https://img.shields.io/badge/MATLAB-262626?style=flat-square)
+
+**Data and cloud**<br>
+![AWS](https://img.shields.io/badge/AWS-262626?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-262626?style=flat-square&logo=googlecloud&logoColor=4285F4) ![BigQuery](https://img.shields.io/badge/BigQuery-262626?style=flat-square&logo=googlebigquery&logoColor=669DF6) ![Docker](https://img.shields.io/badge/Docker-262626?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-262626?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Heroku](https://img.shields.io/badge/Heroku-262626?style=flat-square) ![Git](https://img.shields.io/badge/Git-262626?style=flat-square&logo=git&logoColor=F05032)
+
+**Databases**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-262626?style=flat-square&logo=postgresql&logoColor=8FB8DE) ![MySQL](https://img.shields.io/badge/MySQL-262626?style=flat-square&logo=mysql&logoColor=8FB8DE) ![SQL Server](https://img.shields.io/badge/SQL%20Server-262626?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-262626?style=flat-square&logo=sqlite&logoColor=0F80CC) ![MongoDB](https://img.shields.io/badge/MongoDB-262626?style=flat-square&logo=mongodb&logoColor=47A248)
+
+**Visualisation and design**<br>
+![D3](https://img.shields.io/badge/D3-262626?style=flat-square&logo=d3&logoColor=F9A03C) ![Observable](https://img.shields.io/badge/Observable-262626?style=flat-square&logo=observable&logoColor=ffffff) ![Plotly](https://img.shields.io/badge/Plotly-262626?style=flat-square&logo=plotly&logoColor=7A76FF) ![seaborn](https://img.shields.io/badge/seaborn-262626?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-262626?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-262626?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-262626?style=flat-square&logo=figma&logoColor=F24E1E) ![Blender](https://img.shields.io/badge/Blender-262626?style=flat-square&logo=blender&logoColor=E87D0D) ![Photoshop](https://img.shields.io/badge/Photoshop-262626?style=flat-square) ![Illustrator](https://img.shields.io/badge/Illustrator-262626?style=flat-square)
+
+### GitHub activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kpaul404&layout=compact&locale=en&hide=jupyter%20notebook&theme=transparent&hide_border=true&title_color=f97316&text_color=808080" alt="Most used languages, excluding notebooks">
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kpaul404&show_icons=true&locale=en&layout=compact" alt="kpaul404" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kpaul404&" alt="kpaul404" /></p>
-
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kpaul404&theme=transparent&hide_border=true&ring=f97316&fire=f97316&currStreakLabel=f97316&sideNums=808080&currStreakNum=808080&sideLabels=808080&dates=808080" alt="GitHub contribution totals and streak">
+</p>
