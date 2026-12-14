@@ -13,7 +13,7 @@
   <a href="https://www.jstage.jst.go.jp/article/generativeai/3/0/3_40/_article/-char/en"><img src="https://img.shields.io/badge/Publication-262626?style=for-the-badge" alt="Publication"></a>
 </p>
 
-- 🔭 I’m currently working on **KenyaLearn AI**, an adaptive learning platform piloted in Kenyan schools, and **some other really cool stuff :)**
+- 🔭 I’m currently working on **some other really cool stuff :)**
 
 - ⚡ Fun fact **Poker night with my buddies is one of my favorite ways to unwind. I am no gambler.**
 
@@ -29,7 +29,6 @@
 | **🥈&nbsp;2nd&nbsp;prize** | [Rhea Soil Nutrient Prediction](https://zindi.world/competitions/rhea-soil-nutrient-prediction-challenge/leaderboard) | 2026 | Soil nutrient levels from geospatial data |
 | **🥉&nbsp;3rd** | [EY Urban Heat Island Challenge](https://zindi.world/competitions/urban-heat-island-challenge/discussions/30703) | 2026 | Urban heat intensity from Earth observation data |
 
-More results and projects are on [my portfolio](https://kpaul404.github.io/Nganga-Kamau/).
 
 ### Languages and tools
 
